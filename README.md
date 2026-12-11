@@ -10,6 +10,18 @@ Este repositorio contiene mis soluciones para los retos de **Advent of Code
 
 Las soluciones están escritas en **Python** y se organizan por días.
 
+## Índice
+
+- [Día 1: Dusty Shed](#día-1)
+  - [Parte 1](#día-1-parte-1)
+  - [Parte 2](#día-1-parte-2)
+- [Día 2: Fulminating Farmland](#día-2)
+  - [Parte 1](#día-2-parte-1)
+  - [Parte 2](#día-2-parte-2)
+- [Día 3: Foggy Forest](#día-3)
+  - [Parte 1](#día-3-parte-1)
+  - [Parte 2](#día-3-parte-2)
+
 ## Estructura del proyecto
 
 ```text
@@ -57,6 +69,8 @@ la información que relaciona cada ID con su objeto.
 
 ##### Parte 1
 
+<a id="día-1-parte-1"></a>
+
 Hay que analizar la lista de IDs (`inputs/D1.txt`) e identificar los tres IDs
 que aparecen con mayor frecuencia. La respuesta es el producto de esos tres
 IDs.
@@ -72,6 +86,8 @@ Los tres IDs más frecuentes son `76`, `57` y `43`, cuyo producto es `186276`.
 **Respuesta:** `558775350`.
 
 ##### Parte 2
+
+<a id="día-1-parte-2"></a>
 
 Hay que repetir el análisis buscando ahora los tres IDs que aparecen con menor
 frecuencia. En el ejemplo anterior son `45`, `78` y `55`, cuyo producto es
@@ -103,6 +119,8 @@ robot siempre se desplaza hasta la siguiente aparición de ese color.
 
 ##### Parte 1
 
+<a id="día-2-parte-1"></a>
+
 La distancia entre dos waypoints consecutivos del patrón es una unidad. Por
 ejemplo, desde un waypoint rojo, una instrucción `o` implica recorrer una
 distancia de `1`, mientras que una instrucción `r` implica recorrer `6` para
@@ -123,6 +141,8 @@ comenzando desde un waypoint rojo.
 **Respuesta:** `3527`.
 
 ##### Parte 2
+
+<a id="día-2-parte-2"></a>
 
 Las teclas necesarias para escribir un programa más largo están averiadas,
 pero se pueden reorganizar las instrucciones existentes. Hay que ordenar los
@@ -237,12 +257,16 @@ Este mapa contiene 30 cuadrados:
 
 #### Parte 1
 
+<a id="día-3-parte-1"></a>
+
 Hay que analizar el mapa (`inputs/D3.txt`) y contar todos los cuadrados
 alineados con la cuadrícula.
 
 **Respuesta:** `357`.
 
 #### Parte 2
+
+<a id="día-3-parte-2"></a>
 
 Los protocolos de forestación no requieren que los árboles estén colocados
 siguiendo la cuadrícula. Por tanto, también hay que contar los cuadrados
